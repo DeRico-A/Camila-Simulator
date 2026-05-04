@@ -66,7 +66,7 @@ def get_mood_label():
     if current_mood >= 0.5:
         return "Love"
     elif current_mood > 0.85:
-        return "Hot and Ready"
+        return "Marriable"
     elif current_mood >= 0.3:
         return "Crush"
     elif current_mood < -0.3:
